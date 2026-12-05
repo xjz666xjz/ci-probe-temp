@@ -8,3 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo ok
+  mac:
+    runs-on: macos-14
+    steps:
+      - run: sw_vers && uname -m
