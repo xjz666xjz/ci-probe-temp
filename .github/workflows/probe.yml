@@ -4,11 +4,15 @@ on:
     branches: [main]
   workflow_dispatch:
 jobs:
-  probe:
-    runs-on: ubuntu-latest
+  mac-latest:
+    runs-on: macos-latest
     steps:
-      - run: echo ok
-  mac:
-    runs-on: macos-14
+      - run: sw_vers
+  mac-15:
+    runs-on: macos-15
     steps:
-      - run: sw_vers && uname -m
+      - run: sw_vers
+  mac-13:
+    runs-on: macos-13
+    steps:
+      - run: sw_vers
